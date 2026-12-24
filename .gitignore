@@ -1,0 +1,58 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Datasets, caches and evaluation output
+/data/**
+!/data/raw/
+!/data/raw/.gitkeep
+!/data/processed/
+!/data/processed/.gitkeep
+/reports/**
+!/reports/.gitkeep
+/artifacts/**
+!/artifacts/base/
+!/artifacts/base/.gitkeep
+
+# Learned weights and tokenizer artifacts (local by default)
+/checkpoints/**
+!/checkpoints/recipe_slm_v3_finetune/
+!/checkpoints/recipe_slm_v3_finetune/.gitkeep
+/tokenizer/artifacts/**
+!/tokenizer/artifacts/.gitkeep
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.npy
+*.npz
+*.pkl
+*.csv
+*.jsonl
+*.parquet
+*.zip
+*.log
